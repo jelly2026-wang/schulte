@@ -1,0 +1,26 @@
+{
+  "name": "舒尔特方格 - 专注训练",
+  "short_name": "舒尔特方格",
+  "description": "经典的注意力训练游戏：按顺序快速点击乱序数字，挑战你的最快纪录。",
+  "lang": "zh-CN",
+  "start_url": "./舒尔特方格.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#10101f",
+  "theme_color": "#10101f",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
